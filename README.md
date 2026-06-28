@@ -1,4 +1,4 @@
-# ZambiaMobileNetworks
+# Zambia Mobile Networks
 
 Identify Zambian mobile networks (**Airtel**, **MTN**, **Zamtel**, **Zed Mobile**) from a phone number.
 
