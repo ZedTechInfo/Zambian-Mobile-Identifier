@@ -2,7 +2,7 @@ defmodule ZambiaMobileNetworks.MixProject do
   use Mix.Project
 
   @version "0.1.0"
-  @source_url "https://github.com/cyb3rk1d/zambia_mobile_networks"
+  @source_url "https://github.com/ZedTechInfo/Zambian-Mobile-Identifier"
 
   def project do
     [
@@ -17,7 +17,7 @@ defmodule ZambiaMobileNetworks.MixProject do
       source_url: @source_url,
       docs: [
         main: "readme",
-        extras: ["README.md", "CHANGELOG.md"],
+        extras: ["README.md", "CHANGELOG.md", "LICENSE"],
         source_ref: "v#{@version}"
       ]
     ]
