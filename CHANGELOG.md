@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.2.0
+
+- `normalize/2`: returns the 10-digit local format (`0971234567`), or the 9-digit
+  form with `:strip` (`971234567`); `nil` if the number isn't valid length.
+- `detect/1` documented and tested for 9-digit numbers without the leading `0`.
+- **Breaking:** Zed Mobile (`:zed`) removed — the network has shut down. `098`
+  numbers now return `nil`, and `label(:zed)` no longer exists.
+
 ## v0.1.0
 
 - Initial release: `detect/1`, `supports?/2`, `networks/0`, `prefixes/1`, `label/1`
